@@ -1,0 +1,13 @@
+slug: not-for-profit
+name: Not-for-profit
+description: "Charity / NFP — programmes, grants, donor relations, volunteers, operations, impact."
+category: nfp
+recommended_agents:
+  - programs
+  - grants
+  - donor-relations
+  - volunteer-coordination
+  - operations
+  - impact-reporting
+icon: heart
+order: 60
