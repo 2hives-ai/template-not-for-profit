@@ -1,6 +1,6 @@
 # Not-for-profit
 
-A starter project for a charity / NFP. Six lanes covering programmes, grants, donor relations, volunteers, operations, impact.
+A starter Hive for a charity / NFP. Six lanes covering programmes, grants, donor relations, volunteers, operations, impact.
 
 ## What's in this template
 
